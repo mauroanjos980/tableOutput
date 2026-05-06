@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Assessment 1</title>
+  <style>
+    body {
+      font-family: Arial;
+    }
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Table 1</h2>
+
+<!-- table 1 with all data-->
+<table id="table1">
+
+  <tr><th>Index #</th>    <th>Value</th></tr>
+  <tr><td>A1</td> <td>41</td></tr>
+  <tr><td>A2</td><td>18</td></tr>
+  <tr><td>A3</td><td>21</td></tr>
+  <tr><td>A4</td><td>63</td></tr>
+  <tr><td>A5</td><td>2</td></tr>
+  <tr><td>A6</td><td>53</td></tr>
+  <tr><td>A7</td><td>5</td></tr>
+  <tr><td>A8</td><td>57</td></tr>
+  <tr><td>A9</td><td>60</td></tr>
+  <tr><td>A10</td><td>93</td></tr>
+  <tr><td>A11</td><td>28</td></tr>
+  <tr><td>A12</td><td>3</td></tr>
+  <tr><td>A13</td><td>90</td></tr>
+  <tr><td>A14</td><td>39</td></tr>
+  <tr><td>A15</td><td>80</td></tr>
+  <tr><td>A16</td><td>88</td></tr>
+  <tr><td>A17</td><td>49</td></tr>
+  <tr><td>A18</td><td>60</td></tr>
+  <tr><td>A19</td><td>26</td></tr>
+  <tr><td>A20</td><td>28</td></tr>
+</table>
+
+<!-- table two wit the calculated data-->
+<h2>Table 2</h2>
+<table>
+  <tr><th>Category</th><th>Value</th></tr>
+  <tr><td>Alpha</td><td id="a"></td></tr>
+  <tr><td>Beta</td><td id="b"></td></tr>
+  <tr><td>Charlie</td><td id="c"></td></tr>
+</table>
+
+<script>
+   tData = {
+    A1: 41, A2: 18, A3: 21, A4: 63, A5: 2,
+    A6: 53, A7: 5, A8: 57, A9: 60, A10: 93,
+    A11: 28, A12: 3, A13: 90, A14: 39, A15: 80,
+    A16: 88, A17: 49, A18: 60, A19: 26, A20: 28
+  };
+
+  // calculations to display numbers n not strings
+   a = tData.A5 + tData.A20;
+   b = tData.A15 / tData.A7;
+   c = tData.A13 * tData.A12;
+
+  document.getElementById("a").innerText = a;
+  document.getElementById("b").innerText = b;
+  document.getElementById("c").innerText = c;
+</script>
+
+</body>
+</html>
